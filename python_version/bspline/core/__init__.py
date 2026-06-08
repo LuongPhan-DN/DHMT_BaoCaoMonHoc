@@ -1,0 +1,2 @@
+"""Core B-Spline algorithms."""
+
